@@ -1,0 +1,1 @@
+select * from nsx_data_analytics.tmp_fk.tabela_novos_cpfs_filtrada
